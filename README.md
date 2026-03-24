@@ -1,7 +1,3 @@
-Mám vše co potřebuji — jdeme na to! 🙂
-
----
-
 # simple-signature
 
 > Lightweight utilities for dynamic and declarative function signature manipulation.
@@ -47,7 +43,7 @@ pip install simple-signature
 from simple_signature import signature_from, signature_copy
 ```
 
-Note: This library automatically installs simple-exception as a core dependency.
+ > Note: This library automatically installs simple-exception as a core dependency.
 
 ---
 
@@ -92,7 +88,7 @@ extra = create_keyword_parameter("timeout", annotation=int, default=30)
 def connect(host: str, port: int):
     ...
 
-# connect now reports: (host: str, port: int, timeout: int = 30)
+# connect now reports: (host: str, port: int, *, timeout: int = 30)
 ```
 
 ---
@@ -359,6 +355,6 @@ note about the journey becoming the destination is all about. 🙂
 
 ---
 
-*The library is covered by tests across all modules — unit tests and
-integration tests alike. Tests are part of the repository and serve
+*The library is covered by unit tests across all modules.
+Tests are part of the repository and serve
 as living documentation of the expected behaviour.*

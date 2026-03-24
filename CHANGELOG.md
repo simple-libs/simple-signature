@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
+## [0.1.1] - 2026-03-24
+
+### Fixed
+- Removed stray line from README introduction.
+- Corrected Quick start example: `timeout` parameter now shown as keyword-only (`*`).
+- Fixed last paragraph: removed incorrect reference to integration tests.
+
 ## [0.1.0] - 2026-03-24
 
 ### Added
@@ -27,4 +34,4 @@ and this project adheres to Semantic Versioning.
   provides `SignatureError`, `SignatureBuildError`, and `SignatureParameterError`.
 - **Validation Suite** — Robust internal validation for types, 
   callables, and signature compatibility.
-- Full unit test coverage.
+- Full test coverage (~273 tests)
