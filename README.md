@@ -1,3 +1,12 @@
+# ⚠️ DEPRECATED — Use simplibs instead
+
+This package is deprecated and no longer maintained. 
+
+**Please migrate to:** [`simplibs-signature`](https://pypi.org/project/simplibs-signature/)
+
+This older version remains available for backward compatibility, but new projects should use the simplibs ecosystem instead.
+
+
 # simple-signature
 
 > Lightweight utilities for dynamic and declarative function signature manipulation.

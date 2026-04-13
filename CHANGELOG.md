@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
+## [0.1.2] - 2026-04-13
+ 
+### Deprecated
+- **This package is now deprecated.** Please migrate to [`simplibs-signature`](https://pypi.org/project/simplibs-signature/)
+- `simple-signature` will remain available for backward compatibility, but new projects should use the `simplibs` ecosystem instead
+- The simplibs ecosystem provides better organization, improved API design, and continued maintenance
+- All functionality from `simple-signature` is available in `simplibs-signature` with enhanced features
+ 
+### Migration Guide
+If you're using `simple-signature`, update your imports:
+ 
+```python
+from simplibs.signature import ...
+```
+ 
+The API remains compatible — no code changes needed, just update the package dependency.
+ 
+---
+
 ## [0.1.1] - 2026-03-24
 
 ### Fixed
